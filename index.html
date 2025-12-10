@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пример HTML-страницы с элементами разметки</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Ссылка на ресурс о HTML head -->
+    <link rel="stylesheet" href="https://www.w3schools.com/html/html_head.asp">
+</head>
+<body>
+    <header>
+        <h1>Пример HTML-страницы</h1>
+        <p>Демонстрация базовых HTML-элементов с применением стилей</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Текстовые элементы</h2>
+            <p>Это обычный абзац текста с <strong>выделенным жирным шрифтом</strong> и <em>курсивным начертанием</em>.</p>
+            <p>Второй абзац для демонстрации текстового контента с разными стилями форматирования.</p>
+        </section>
+
+        <section>
+            <h2>Списки</h2>
+            <div class="lists-container">
+                <div>
+                    <h3>Маркированный список</h3>
+                    <ul>
+                        <li>Первый элемент списка</li>
+                        <li>Второй элемент списка</li>
+                        <li>Третий элемент списка с <strong>жирным текстом</strong></li>
+                        <li>Четвертый элемент списка с <em>курсивным текстом</em></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Нумерованный список</h3>
+                    <ol>
+                        <li>Первый пронумерованный элемент</li>
+                        <li>Второй пронумерованный элемент</li>
+                        <li>Третий пронумерованный элемент</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Изображение</h2>
+            <p>Ниже представлено демонстрационное изображение:</p>
+            <img src="c:\Users\палина минен\OneDrive\Pictures\1731874693148.jpg" alt="Демонстрационное изображение">
+        </section>
+
+        <section>
+            <h2>Таблица</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Заголовок 1</th>
+                        <th>Заголовок 2</th>
+                        <th>Заголовок 3</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Ячейка 1-1</td>
+                        <td>Ячейка 1-2</td>
+                        <td>Ячейка 1-3</td>
+                    </tr>
+                    <tr>
+                        <td>Ячейка 2-1</td>
+                        <td>Ячейка 2-2</td>
+                        <td>Ячейка 2-3</td>
+                    </tr>
+                    <tr>
+                        <td>Ячейка 3-1</td>
+                        <td>Ячейка 3-2</td>
+                        <td>Ячейка 3-3</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Форма с различными элементами</h2>
+            <form id="demo-form">
+                <div class="form-group">
+                    <label for="name">Текстовое поле:</label>
+                    <input type="text" id="name" name="name" placeholder="Введите ваше имя">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Поле email:</label>
+                    <input type="email" id="email" name="email" placeholder="email@example.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Поле пароля:</label>
+                    <input type="password" id="password" name="password" placeholder="Введите пароль">
+                </div>
+
+                <div class="form-group">
+                    <label for="date">Поле даты:</label>
+                    <input type="date" id="date" name="date">
+                </div>
+
+                <div class="form-group">
+                    <label for="file">Загрузка файла:</label>
+                    <input type="file" id="file" name="file">
+                </div>
+
+                <div class="form-group">
+                    <label for="range">Ползунок:</label>
+                    <input type="range" id="range" name="range" min="0" max="100" value="50">
+                </div>
+
+                <div class="form-group">
+                    <label for="color">Выбор цвета:</label>
+                    <input type="color" id="color" name="color" value="#4a6fa5">
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Текстовое поле:</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Введите ваше сообщение"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="country">Выпадающий список:</label>
+                    <select id="country" name="country">
+                        <option value="" selected disabled>Выберите страну</option>
+                        <option value="ru">Россия</option>
+                        <option value="us">США</option>
+                        <option value="fr">Франция</option>
+                        <option value="jp">Япония</option>
+                    </select>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <p>Чекбоксы:</p>
+                    <label>
+                        <input type="checkbox" name="interests" value="sports"> Спорт
+                    </label>
+                    <label>
+                        <input type="checkbox" name="interests" value="music"> Музыка
+                    </label>
+                    <label>
+                        <input type="checkbox" name="interests" value="books"> Книги
+                    </label>
+                </div>
+
+                <div class="form-group radio-group">
+                    <p>Радиокнопки:</p>
+                    <label>
+                        <input type="radio" name="gender" value="male"> Мужской
+                    </label>
+                    <label>
+                        <input type="radio" name="gender" value="female"> Женский
+                    </label>
+                    <label>
+                        <input type="radio" name="gender" value="other"> Другой
+                    </label>
+                </div>
+
+                <div class="form-group">
+                    <button type="submit">Отправить форму</button>
+                    <button type="reset">Сбросить</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Пример HTML-страницы с использованием базовых элементов разметки</p>
+        <p>Все стили подключены из отдельного CSS-файла</p>
+    </footer>
+</body>
+</html>
